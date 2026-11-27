@@ -63,5 +63,7 @@ week-1-portfolio-assignment/
 - LinkedIn: [Barath Kumar](https://www.linkedin.com/in/barathkumar-m-44a389379/)
 
 ---
+## Live Demo
+[View My Portfolio](https://week-1-portfolio-assignment-559b6fw2f-bkbarath54-1734s-projects.vercel.app/)
 
 ⭐ Thank you for visiting my portfolio project!
